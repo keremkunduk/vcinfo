@@ -1,3 +1,6 @@
 # vcinfo
-This program notifies you with a discord bot(not included in code you need to create it at discord developers website and add that bot to server) [when someone left, join, on/off stream, deafen/undeafen or move to another channel] what happened on top left of the screen with username if it's happened on your voice channel.
-Also records everything on 'vclog.txt'
+
+Ever wanted to disable discord in game overlay without losing track of what happening in your current voice channel? Yeah, me too.
+This Bot and Overlay hybrid ensures that you don't miss a single thing in your voice channel
+Basically you need to create a new discord bot, add it in your server and fill the required areas(server id, your discord name and the bot token) on the code and you are good to go.
+in addition, it records everything(from someone mutes itself to moving another channel) in 'vclog.txt' automatically!
